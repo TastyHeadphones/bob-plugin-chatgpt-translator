@@ -1,0 +1,27 @@
+{
+  "identifier": "com.github.young.bob-plugin-chatgpt-translator",
+  "version": "1.0.0",
+  "category": "translate",
+  "name": "ChatGPT Web Translator",
+  "summary": "Unofficial ChatGPT Web API Translator",
+  "icon": "icon.png",
+  "author": "Antigravity",
+  "homepage": "https://github.com/ripperhe/Bob",
+  "minVersion": "0.5.0",
+  "options": [
+    {
+      "identifier": "cookie",
+      "type": "text",
+      "title": "Cookie",
+      "defaultValue": "",
+      "placeholder": "Copy full cookie string from chatgpt.com"
+    },
+    {
+      "identifier": "model",
+      "type": "text",
+      "title": "Model Name",
+      "defaultValue": "gpt-4o",
+      "placeholder": "e.g. gpt-4o, text-davinci-002-render-sha"
+    }
+  ]
+}
